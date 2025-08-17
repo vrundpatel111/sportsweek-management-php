@@ -1,0 +1,87 @@
+/* CSS for the login form */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+.login-form {
+    width: 300px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.login-form header {
+    text-align: center;
+}
+
+.login-form header .title {
+    margin: 0;
+    color: #333;
+}
+
+.login-form header .title2 {
+    margin-top: 5px;
+    color: #666;
+}
+
+.login-form div {
+    margin-bottom: 20px;
+}
+
+.login-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.login-form .error-message {
+    color: #ff0000;
+    font-size: 14px;
+}
+
+.login-form button[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background-color: #007bff;
+    color: #fff;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login-form button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+.login-form small {
+    display: block;
+    margin-top: 10px;
+    color: #666;
+}
+
+.login-form a.signup-page {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.login-form a.signup-page:hover {
+    text-decoration: underline;
+}
